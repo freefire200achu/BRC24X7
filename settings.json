@@ -31,7 +31,6 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "Follow SmoothDBest "
       ]
     },
     "chat-log": true,
